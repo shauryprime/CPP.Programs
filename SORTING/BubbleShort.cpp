@@ -13,10 +13,10 @@ int main()
 {
     vector<int> arr = {5, 4, 3, 6, 2, 1};
     int n = arr.size();
-   
+
     for (int j = 1; j <= n - 1; j++)
     {
-         int swaps = 0;
+        int swaps = 0;
         for (int i = 0; i < n - 1; i++)
         {
             if (arr[i] > arr[i + 1])
